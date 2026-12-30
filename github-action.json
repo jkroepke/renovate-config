@@ -31,6 +31,7 @@
       "groupName": "dev dependencies",
       "matchDepTypes": ["devDependencies", "optionalDependencies"],
       "matchManagers": ["npm"],
+      "semanticCommitType": "chore",
       "semanticCommitScope": "dev",
       "addLabels": [
         "chore"
